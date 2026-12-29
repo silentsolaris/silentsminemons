@@ -1,5 +1,4 @@
 {
-	num: 42008,
     	accuracy: 90,
 		basePower: 140,
 		category: "Physical",

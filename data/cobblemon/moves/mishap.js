@@ -1,5 +1,4 @@
 {
-	num: 42006,
 		accuracy: 85,
 		basePower: 0,
 		category: "Status",
