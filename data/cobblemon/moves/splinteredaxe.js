@@ -8,21 +8,14 @@
 		priority: 0,
 		flags: {contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1},
 		onAfterHit(target, source, move) {
-			if (!move.hasSheerForce && source.hp) {
-				for (const side of source.side.foeSidesWithConditions()) {
-					side.addSideCondition('spikes');
-					side.addSideCondition('spikes');
-				}
+	if (!target || target.fainted || target.hp <= 0 || !move.hasSheerForce) {
+			for (const side of source.side.foeSidesWithConditions()) {
+				side.addSideCondition('spikes');
+				side.addSideCondition('spikes');
 			}
-		},
-		onAfterSubDamage(damage, target, source, move) {
-			if (!move.hasSheerForce && source.hp) {
-				for (const side of source.side.foeSidesWithConditions()) {
-					side.addSideCondition('spikes');
-					side.addSideCondition('spikes');
-				}
-			}
-		},
+		}
+	}
+		}
 		target: "normal",
 		type: "Steel",
 		contestType: "Cool",
