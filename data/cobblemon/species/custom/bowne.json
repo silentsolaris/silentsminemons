@@ -298,26 +298,6 @@
       ],
       "requirements": [],
       "requiredContext": "minecraft:wither_rose"
-	},
-  {
-      "id": "bowne_spinerado",
-      "variant": "level_up",
-      "result": "spinerado",
-      "consumeHeldItem": false,
-      "learnableMoves": [
-        "triplewhip"
-      ],
-      "requirements": [
-        {
-          "variant": "party_member",
-          "minLevel": 36
-        },
-        {
-          "variant": "party_member",
-          "target": "type=ground",
-          "contains": true
-        }
-      ]
-    }
+	}
 	]
 }

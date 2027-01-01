@@ -43,7 +43,7 @@
   "catchRate": 150,
   "eggCycles": 25,
   "baseFriendship": 50,
-  "shoulderMountable": true,
+  "shoulderMountable": false,
   "baseScale": 1,
   "standingEyeHeight": 1,
   "hitbox": {
